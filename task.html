@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IG Photos</title>
+<link rel="stylesheet" href="style.css">
+<main>
+<header><span><img src="icon32.png" width="26" height="26" alt=""> IG Photos</span><small>Version 1.3.0</small></header>
+<section id="guide" hidden>
+<h1>Open a profile first</h1>
+<p>Sign in on Instagram, open a profile and wait for the post grid to load. Then click the IG Photos icon in your toolbar.</p>
+<a href="https://www.instagram.com/" target="_blank" rel="noopener">Open Instagram ↗</a>
+</section>
+<section id="work" hidden>
+<h1 id="name"></h1>
+<div id="path"></div>
+<div id="setup" hidden>
+<p>Choose a parent folder once. IG Photos will create a separate folder for each username and check the files there before saving.</p>
+<button id="pick">Choose folder and start</button>
+<button id="allow" class="plain" hidden>Allow folder access</button>
+<button id="standard" class="plain">Use browser downloads</button>
+<p class="note">If your browser blocks the Downloads folder, create a folder called IG Photos inside it and select that folder.</p>
+</div>
+<div class="row">
+<div><strong id="posts">0</strong>Posts read</div>
+<div><strong id="saved">0</strong>Saved</div>
+<div><strong id="skip">0</strong>Already saved</div>
+<div><strong id="errors">0</strong>Issues logged</div>
+</div>
+<div role="status" id="status">Checking folder access…</div>
+<button id="stop" hidden>Stop</button>
+<button id="retry" hidden>Retry incomplete posts</button>
+<button id="live" class="plain" hidden>View post tab</button>
+<button id="again" hidden>Scan again</button>
+<button id="resume" hidden>Continue</button>
+<button id="profile" class="plain">View profile</button>
+<button id="folder" class="plain" hidden>Show in folder</button>
+<button id="change" class="plain" hidden>Change folder</button>
+<p id="diag"></p>
+<div id="previews" hidden>Some posts only have grid previews. These can be cropped or show video covers. They do not include the full carousel.<br>
+<button id="preview" class="plain">Save available previews separately</button></div>
+<details id="issues" hidden><summary>Issue history, including previous attempts</summary><ol id="list"></ol></details>
+</section>
+<footer>Keep this tab, the original profile and the temporary post tab open during the scan. Only save photos you have permission to download.</footer>
+</main>
+<script type="module" src="task.js"></script>
+</html>

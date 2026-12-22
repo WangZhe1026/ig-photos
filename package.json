@@ -1,0 +1,9 @@
+{
+  "name": "ig-photos",
+  "version": "1.3.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/storage.mjs && node tests/profile.mjs && node tests/direct.mjs"
+  }
+}
